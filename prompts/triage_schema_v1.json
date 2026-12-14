@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TicketTriageResponse",
+  "version": "1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "category",
+    "priority",
+    "suggested_reply",
+    "confidence",
+    "reasoning",
+    "fallback_used",
+    "prompt_version"
+  ],
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "access_auth",
+        "hardware",
+        "software",
+        "network",
+        "facilities",
+        "billing_hr",
+        "manual_triage"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "critical"]
+    },
+    "suggested_reply": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 600
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "reasoning": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 300
+    },
+    "fallback_used": {
+      "type": "boolean"
+    },
+    "prompt_version": {
+      "type": "string"
+    }
+  }
+}

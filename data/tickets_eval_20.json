@@ -1,0 +1,22 @@
+[
+  {"id": 1, "title": "SSO login loop with Okta MFA error", "description": "User alex.r@example.test cannot complete MFA authenticator sign-in; blocked from portal.", "expected_category": "access_auth", "expected_priority": "high"},
+  {"id": 2, "title": "Password reset link expired immediately", "description": "Locked out after three attempts; please call 415-555-0111 to verify account.", "expected_category": "access_auth", "expected_priority": "high"},
+  {"id": 3, "title": "Request read-only Jira permission for contractor", "description": "Need project permission updated for onboarding next month.", "expected_category": "access_auth", "expected_priority": "low"},
+  {"id": 4, "title": "Global SSO token expired outage for all staff", "description": "Everyone on floor 3 gets access denied after SSO rotation.", "expected_category": "access_auth", "expected_priority": "critical"},
+  {"id": 5, "title": "Laptop battery swollen and trackpad unresponsive", "description": "Device overheating on desk 4B; user blocked from opening presentations.", "expected_category": "hardware", "expected_priority": "high"},
+  {"id": 6, "title": "External monitor flickering on USB-C docking station", "description": "Screen flickers every few minutes when connected through office dock.", "expected_category": "hardware", "expected_priority": "medium"},
+  {"id": 7, "title": "Third-floor shared printer paper jam sensor broken", "description": "Printer refuses jobs even after tray clear.", "expected_category": "hardware", "expected_priority": "medium"},
+  {"id": 8, "title": "Request ergonomic keyboard and headset swap", "description": "Minor request whenever spare hardware arrives.", "expected_category": "hardware", "expected_priority": "low"},
+  {"id": 9, "title": "VS Code crashes when opening Docker workspace", "description": "IDE exits with out-of-memory error after plugin update.", "expected_category": "software", "expected_priority": "medium"},
+  {"id": 10, "title": "Assign Figma enterprise license for new designer", "description": "Need software license provisioned; email onboarding@example.test.", "expected_category": "software", "expected_priority": "medium"},
+  {"id": 11, "title": "Excel pivot macro freezes on large workbook", "description": "App hangs while refreshing quarterly sheet; workaround exists on web version.", "expected_category": "software", "expected_priority": "low"},
+  {"id": 12, "title": "Office Wi-Fi drops packets across entire east wing", "description": "All staff on east subnet disconnected; internet offline during client demo.", "expected_category": "network", "expected_priority": "critical"},
+  {"id": 13, "title": "Corporate VPN connection fails with DNS timeout", "description": "Remote engineer blocked from staging cluster; call 212-555-0188.", "expected_category": "network", "expected_priority": "high"},
+  {"id": 14, "title": "Ethernet wall port inactive at workstation 12", "description": "Switch link light stays off after plugging patch cable.", "expected_category": "network", "expected_priority": "medium"},
+  {"id": 15, "title": "Conference room B projector bulb dim", "description": "Meeting room display is readable but slightly washed out.", "expected_category": "facilities", "expected_priority": "medium"},
+  {"id": 16, "title": "Badge access reader stuck on 4th floor stairwell", "description": "Door badge reader beeps red for incoming team members.", "expected_category": "facilities", "expected_priority": "high"},
+  {"id": 17, "title": "HVAC temperature too warm in training room", "description": "Air conditioning vents blowing warm air in building B.", "expected_category": "facilities", "expected_priority": "medium"},
+  {"id": 18, "title": "Travel expense reimbursement still pending", "description": "Submitted hotel invoice last week; contact maya.p@example.test.", "expected_category": "billing_hr", "expected_priority": "medium"},
+  {"id": 19, "title": "Question on monthly payslip tax form download", "description": "How do I download last year's tax form from payroll portal?", "expected_category": "billing_hr", "expected_priority": "low"},
+  {"id": 20, "title": "Vendor payment invoice discrepancy on cloud stipend", "description": "Need billing_hr review for duplicate vendor invoice charge.", "expected_category": "billing_hr", "expected_priority": "medium"}
+]
